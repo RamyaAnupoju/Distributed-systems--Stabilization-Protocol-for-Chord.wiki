@@ -18,5 +18,6 @@ To handle the above concurrency issue, the following there methods are implement
 * stabilize : Instead of initiating predecessor immediately, the stabilize routine is called periodically (for every 5 seconds). Asks successor who its predecessor is. If it is us, then we are good. If not, then we have a new successor, and we notify him of us.
 * notify : When there is a change in the successor, it receives notification from the stabilized function and updates predecessor accordingly
 * fix_fingers : The fix fingers function is used to make regular updates to the finger table and is called periodically (for every 5 seconds). It selects one random index from the table and corrects it so that it can appropriately indicate any new nodes that have joined the network in its finger table.
-
+![](https://github.com/RamyaAnupoju/Distributed-systems--Stabilization-Protocol-for-Chord/blob/main/Images/Chord%20with%20stabilization.PNG)
+Note:  When the new node n is added to the network, the network will not be in the health state until the stabilization is done. 
 
